@@ -1,0 +1,733 @@
+/* =========================================================
+   BOOKING PAGE (BOOKMYSHOW STYLE WITH SEATSNAP LOGO & THEME)
+   ========================================================= */
+
+.bms-booking-root {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f2f5f9;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #222222;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─────────────────────────────────────────────────────────
+   1. TOP NAVIGATION BAR
+   ───────────────────────────────────────────────────────── */
+.bms-top-nav {
+  background-color: #ffffff;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.bms-nav-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex: 1;
+}
+
+/* SeatSnap Logo in Header */
+.bms-seatsnap-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.bms-seatsnap-logo .logo-icon-box {
+  background: linear-gradient(135deg, #ff5722, #f4511e);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 800;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(255, 87, 34, 0.35);
+}
+
+.bms-seatsnap-logo .logo-text-bms {
+  font-size: 22px;
+  font-weight: 800;
+  color: #111111;
+  letter-spacing: -0.5px;
+}
+
+.bms-seatsnap-logo .logo-text-bms span {
+  color: #ff5722;
+}
+
+/* Search bar */
+.bms-search-container {
+  display: flex;
+  align-items: center;
+  background-color: #f5f6f8;
+  border: 1px solid #e2e4e8;
+  border-radius: 8px;
+  padding: 8px 14px;
+  width: 480px;
+  max-width: 100%;
+}
+
+.search-glyph {
+  font-size: 14px;
+  margin-right: 10px;
+  opacity: 0.6;
+}
+
+.bms-search-input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 13.5px;
+  color: #333333;
+}
+
+/* Nav Right */
+.bms-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.bms-location-selector {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bms-location-dropdown {
+  border: 1px solid #d5d8dc;
+  background-color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #333333;
+  cursor: pointer;
+  outline: none;
+}
+
+.bms-btn-back {
+  background-color: #ff5722;
+  color: #ffffff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(255, 87, 34, 0.3);
+}
+
+.bms-btn-back:hover {
+  background-color: #e64a19;
+}
+
+/* Sub-nav categories bar */
+.bms-sub-nav {
+  background-color: #1f2533;
+  color: #cccccc;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 32px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.bms-sub-nav-left {
+  display: flex;
+  gap: 22px;
+}
+
+.nav-link {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffffff;
+}
+
+.bms-sub-nav-right {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link-secondary {
+  cursor: pointer;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+/* ─────────────────────────────────────────────────────────
+   2. MOVIE HERO BANNER (BookMyShow dark backdrop style)
+   ───────────────────────────────────────────────────────── */
+.bms-hero-banner {
+  position: relative;
+  background: linear-gradient(90deg, #1a1a24 24.97%, #1a1a24 38.3%, rgba(26, 26, 36, 0.8) 100%),
+              url('https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/namit-malhotra-s-ramayana-et00451914-1792999949.jpg') center/cover no-repeat;
+  color: #ffffff;
+  padding: 44px 32px;
+  overflow: hidden;
+}
+
+.bms-hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 36px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.bms-poster-wrapper {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  width: 250px;
+  height: 380px;
+}
+
+.bms-main-poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bms-in-cinemas-tag {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  color: #ffffff;
+  text-align: center;
+  padding: 6px 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.bms-movie-meta {
+  flex: 1;
+}
+
+.bms-movie-heading {
+  font-size: 36px;
+  font-weight: 800;
+  margin: 0 0 16px 0;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+}
+
+/* Interest card */
+.bms-interest-card {
+  background-color: #333545;
+  border-radius: 8px;
+  padding: 12px 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.interest-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.star-symbol {
+  font-size: 20px;
+  color: #ff5722;
+}
+
+.interest-count {
+  font-size: 16px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.interest-text {
+  font-size: 13px;
+  color: #cccccc;
+}
+
+.btn-bms-interested {
+  background-color: #ffffff;
+  color: #ff5722;
+  border: none;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-bms-interested:hover {
+  background-color: #ff5722;
+  color: #ffffff;
+}
+
+/* Chips / Badges */
+.bms-chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.bms-chip {
+  background-color: #e5e5e5;
+  color: #111111;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.bms-chips-row.lang-row {
+  margin-bottom: 16px;
+}
+
+.bms-lang-badge {
+  background-color: #ffffff;
+  color: #ff5722;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 14px;
+}
+
+.bms-quick-info {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  color: #bbbbbb;
+  margin-bottom: 24px;
+}
+
+.btn-book-tickets-hero {
+  background-color: #ff5722;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 14px 48px;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: 0 4px 16px rgba(255, 87, 34, 0.4);
+  transition: all 0.2s ease;
+}
+
+.btn-book-tickets-hero:hover {
+  background-color: #f4511e;
+  transform: translateY(-2px);
+}
+
+/* ─────────────────────────────────────────────────────────
+   3. DATE SELECTOR & SHOWTIME FILTERS
+   ───────────────────────────────────────────────────────── */
+.bms-date-bar-section {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e1e4e8;
+  position: sticky;
+  top: 68px;
+  z-index: 900;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.bms-date-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  padding: 10px 32px 6px;
+  gap: 14px;
+  overflow-x: auto;
+}
+
+.bms-date-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  min-width: 60px;
+  transition: all 0.2s ease;
+}
+
+.bms-date-card .d-day {
+  font-size: 11px;
+  font-weight: 700;
+  color: #666666;
+}
+
+.bms-date-card .d-num {
+  font-size: 18px;
+  font-weight: 800;
+  color: #222222;
+}
+
+.bms-date-card .d-month {
+  font-size: 10px;
+  font-weight: 700;
+  color: #666666;
+}
+
+.bms-date-card.active-date {
+  background-color: #ff5722;
+  color: #ffffff;
+  border-color: #ff5722;
+}
+
+.bms-date-card.active-date .d-day,
+.bms-date-card.active-date .d-num,
+.bms-date-card.active-date .d-month {
+  color: #ffffff;
+}
+
+.bms-filter-strip {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 8px 32px 14px;
+  border-top: 1px solid #f0f0f0;
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #555555;
+  text-transform: uppercase;
+}
+
+.filter-btn {
+  background-color: #ffffff;
+  border: 1px solid #d5d8dc;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #333333;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  border-color: #ff5722;
+  color: #ff5722;
+}
+
+.filter-btn.active {
+  background-color: #ff5722;
+  border-color: #ff5722;
+  color: #ffffff;
+}
+
+/* ─────────────────────────────────────────────────────────
+   4. CINEMA LIST & SHOWTIMES
+   ───────────────────────────────────────────────────────── */
+.bms-cinemas-container {
+  max-width: 1200px;
+  margin: 28px auto 40px;
+  width: 100%;
+  padding: 0 32px;
+  box-sizing: border-box;
+}
+
+.bms-legend-row {
+  display: flex;
+  gap: 20px;
+  font-size: 12px;
+  color: #666666;
+  margin-bottom: 16px;
+  justify-content: flex-end;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legend-dot.available {
+  background-color: #4caf50;
+}
+
+.legend-dot.fast-filling {
+  background-color: #ff9800;
+}
+
+.legend-dot.almost-full {
+  background-color: #f44336;
+}
+
+.bms-cinema-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e5e8ec;
+  padding: 22px 26px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.cinema-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  border-bottom: 1px dashed #e8e8e8;
+  padding-bottom: 12px;
+}
+
+.cinema-name-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.heart-icon {
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.cinema-name {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+  color: #111111;
+}
+
+.cinema-facilities {
+  font-size: 12px;
+  color: #777777;
+}
+
+.cinema-showtimes-grid {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.showtime-pill {
+  border: 1.5px solid #4caf50;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 10px 16px;
+  min-width: 105px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.showtime-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #f6fcf7;
+}
+
+.showtime-pill.fast-filling {
+  border-color: #ff9800;
+}
+
+.showtime-pill.almost-full {
+  border-color: #f44336;
+}
+
+.show-time {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #222222;
+}
+
+.show-type {
+  font-size: 10px;
+  color: #4caf50;
+  font-weight: 700;
+}
+
+.showtime-pill.fast-filling .show-type {
+  color: #ff9800;
+}
+
+.showtime-pill.almost-full .show-type {
+  color: #f44336;
+}
+
+.show-price {
+  font-size: 11px;
+  font-weight: 600;
+  color: #666666;
+}
+
+/* ─────────────────────────────────────────────────────────
+   5. ABOUT THE MOVIE, CAST & CREW
+   ───────────────────────────────────────────────────────── */
+.bms-about-section {
+  max-width: 1200px;
+  margin: 0 auto 50px;
+  width: 100%;
+  padding: 0 32px;
+  box-sizing: border-box;
+}
+
+.bms-section-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #111111;
+  margin-bottom: 14px;
+}
+
+.bms-synopsis {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #444444;
+  margin: 0;
+}
+
+.bms-people-carousel {
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+}
+
+.person-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.person-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.person-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: #222222;
+  margin-bottom: 2px;
+}
+
+.person-role {
+  font-size: 11px;
+  color: #777777;
+}
+
+/* ─────────────────────────────────────────────────────────
+   6. FOOTER
+   ───────────────────────────────────────────────────────── */
+.bms-footer {
+  background-color: #2b3149;
+  color: #ffffff;
+  text-align: center;
+  padding: 36px 20px;
+  margin-top: auto;
+}
+
+.footer-seatsnap-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.footer-seatsnap-brand .logo-icon-box {
+  background-color: #ff5722;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-seatsnap-brand span {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.footer-seatsnap-brand span span {
+  color: #ff5722;
+}
+
+.bms-footer p {
+  font-size: 13px;
+  color: #aaaaaa;
+  margin: 4px 0;
+}
+
+.footer-disclaimer {
+  font-size: 11px;
+  color: #777777;
+  margin-top: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 860px) {
+  .bms-hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .bms-interest-card {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .bms-search-container {
+    display: none;
+  }
+}

@@ -1,0 +1,28 @@
+Project Design Phase-II
+Solution Requirements (Functional & Non-functional)
+
+Date	30 oct 2026
+Team ID	Anjali Chowdary
+Project Name	Movie booking System
+Maximum Marks	4 Marks
+
+Functional Requirements:
+Following are the functional requirements of the proposed solution.
+FR No.	Functional Requirement (Epic)	Sub Requirement (Story / Sub-Task)
+FR-1	User Registration	Registration through Form
+Registration through Gmail
+
+FR-2 	verification	Confirmation with password
+		
+
+
+Non-functional Requirements:
+Following are the non-functional requirements of the proposed solution.
+FR No.	Non-Functional Requirement	Description
+NFR-1	Usability	Very simple to use  to booking the seats for movie
+NFR-2	Security	You have the password to your account
+NFR-3	Reliability	To booking system
+NFR-4	Performance	Performance was login,create account,selecting movies and booking the seat and you can do onlie payment
+NFR-5	Availability	It is an open-source website
+NFR-6	Scalability	
+
