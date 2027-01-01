@@ -30,7 +30,11 @@ const App = () => {
     setCurrentPage('displayuser');
   };
 
-  
+  const handleNavigateToStream = () => {
+    console.log('Navigating to Stream page...');
+    setCurrentPage('Stream');
+  };
+
   const handleNavigateToEvent = () => {
     console.log('Navigating to Event page...');
     setCurrentPage('Event');
